@@ -1,0 +1,17 @@
+# PyTorch for CUDA 12.8 (tested on an RTX 5090). For another CUDA version, change cu128 in these three lines; see README.
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
+
+transformers==5.26.0
+tokenizers==0.23.3
+accelerate==1.16.0
+huggingface_hub==2.6.0
+kagglehub==1.0.3
+numpy==2.4.6
+pandas==3.1.2
+pillow==13.0.0
+scikit-learn==1.9.1
+tensorboard==2.22.0
+openslide-python==1.4.7
+openslide-bin==4.0.1.2

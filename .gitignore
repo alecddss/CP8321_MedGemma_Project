@@ -1,0 +1,12 @@
+# Created by the scripts
+dataset/
+outputs/
+runs/
+logs/
+
+# Local only
+backups/
+__pycache__/
+.env
+kaggle.json
+analysis
